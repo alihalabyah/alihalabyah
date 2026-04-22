@@ -62,12 +62,3 @@ If you want to include stats cards, add these snippets at the bottom:
 ![Ali's GitHub stats](https://github-readme-stats.vercel.app/api?username=alihalabyah&show_icons=true)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=alihalabyah&layout=compact)
 ```
-
-### Publish as Profile README
-
-To show this on your GitHub profile:
-
-1. Create a repository named exactly `alihalabyah`.
-2. Add this content to `README.md` in that repository.
-3. Pin your most relevant repos on your GitHub profile.
-profile refresh marker 2026-04-22
